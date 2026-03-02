@@ -65,9 +65,6 @@ public class BalanceService {
         return responses;
     }
 
-    /**
-     * transactions for single user
-     */
     @Transactional
     public TransactionResponse processUserTransactions(
             String userId,
