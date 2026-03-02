@@ -7,8 +7,8 @@ there are the apis. more details see:[BalanceController](src/main/java/com/examp
 POST http://localhost:8080/api/v1/balances/transactions
 
 #查询交易
-GET http://localhost:8080/api/v1/balances/transactionsHistory/{{userId}}
+GET http://localhost:8080/api/v1/balances/transactionsHistory/{userId}
 
 #查询余额
-GET http://localhost:8080/api/v1/balances/{{userId}}
+GET http://localhost:8080/api/v1/balances/{userId}
 ```
