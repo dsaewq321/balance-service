@@ -1,7 +1,7 @@
 # balance-service
 
 ### API
-there are the apis. more details see:[BalanceController]([BalanceController.java](BalanceController.java))
+there are the apis. more details see:[BalanceController](src/main/java/com/example/balanceservice/controller/BalanceController.java)
 ```
 #发起交易
 POST http://localhost:8080/api/v1/balances/transactions
